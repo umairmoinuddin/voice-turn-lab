@@ -1,5 +1,7 @@
 # Handling interruptions in a voice assistant
 
+[![Can a stale answer reach playback? First request Lost badge, Interruption Laptop return, Badge callback Discard. The turn ID check discards the late badge result before playback.](story.png)](https://umairmoinuddin.github.io/voice-turn-lab/)
+
 [Try the interruption lab](https://umairmoinuddin.github.io/voice-turn-lab/) · [Project walkthroughs](https://github.com/umairmoinuddin/umairmoinuddin/blob/main/PROJECTS.md)
 
 **Voice agents · Agent tracing and observability · Cancellation tests**
