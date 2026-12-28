@@ -1,5 +1,11 @@
 # Handling interruptions in a voice assistant
 
+[Try the interruption lab](https://umairmoinuddin.github.io/voice-turn-lab/) · [Project walkthroughs](https://github.com/umairmoinuddin/umairmoinuddin/blob/main/PROJECTS.md)
+
+**Voice agents · Agent tracing and observability · Cancellation tests**
+
+Switch topics during an outstanding lookup and inspect the late result. This browser simulation tests turn ownership. [Receiver-side LiveKit measurements](https://github.com/umairmoinuddin/livekit-customer-360) cover audio buffering separately.
+
 A user asks about a lost badge, then switches to a laptop return. If the badge lookup finishes late, the assistant can speak the wrong answer. I give each turn an ID and check it before accepting a transcript, a search result or a playback callback.
 
 ![Illustrative turn timeline showing a superseded badge reply dropped before playback](preview.png)

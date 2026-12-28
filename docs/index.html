@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Turn lab · Workplace assistant</title>
+<style>
+body{background:#092635;color:#f1faf9;font:17px/1.55 system-ui;margin:5vh auto;padding:20px;max-width:830px}h1{font-size:clamp(2rem,6vw,3.8rem);line-height:1.05;letter-spacing:-.04em;margin:20px 0}small,label{color:#a5e9d5}input,button{font:inherit;border:0;border-radius:8px;padding:.65em .85em;box-sizing:border-box}input[type=text]{width:100%;margin:8px 0}button{cursor:pointer;background:#a5e9d5;color:#092635;margin:6px 4px 6px 0;font-weight:650}button:disabled{opacity:.55}#stop{background:#ffc6a3}section{background:#153b4b;padding:20px;border-radius:16px;margin:20px 0}pre{white-space:pre-wrap;font-size:14px}#reply{font-size:1.3rem}p{margin:12px 0}summary{cursor:pointer}
+</style>
+<main><small>TURN LAB &nbsp; / &nbsp; SYNTHETIC WORKPLACE POLICIES</small>
+<h1>What if you interrupt?</h1>
+<p>Ask about a lost badge, how to return a laptop or how to book a room. Send another question while the first answer is loading.</p>
+<form><label for="q">Your question</label><input type="text" id="q" value="I lost my badge" required>
+<button>Ask</button><button type="button" id="mic">Use microphone</button><button type="button" id="stop">Interrupt</button>
+<label><input type="checkbox" id="voice"> Read aloud</label></form>
+<p>Typing with speech off stays local. Speech services may send audio or text to your browser provider. Use fictional questions only.</p>
+<section aria-live="polite"><small id="state">READY</small><p id="reply">Waiting for a question.</p></section>
+<details open><summary>Recent events · milliseconds since turn start</summary><pre id="log"></pre></details>
+<p>Retrieval has an artificial 700 ms delay for interruption testing. Timing is browser event time and excludes any measurement of audible playback onset.</p></main>
+<script src="turns.js"></script><script src="app.js"></script></html>
