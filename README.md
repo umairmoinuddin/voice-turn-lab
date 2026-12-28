@@ -1,6 +1,8 @@
-# Can a voice assistant stop answering in time?
+# Handling interruptions in a voice assistant
 
-A user asks about a lost badge and immediately changes the question to a laptop return. The earlier answer may arrive after the new question. Should it still play?
+A user asks about a lost badge, then switches to a laptop return. If the badge lookup finishes late, the assistant can speak the wrong answer. I give each turn an ID and check it before accepting a transcript, a search result or a playback callback.
+
+Try the [interactive demo](index.html) locally or inspect the [interruption tests](turns.test.js). The demo uses a deliberate delay so you can reproduce the race without a microphone.
 
 ## Quick start
 
@@ -31,6 +33,6 @@ Cancelling playback alone leaves pending retrieval and recognition callbacks ali
 
 Tests reject 100 interrupted retrievals, exercise duplicate transcripts and use a simulated browser adapter to verify only the latest reply plays. The 700 ms delay is injected to make races visible. The speaking state indicates dispatch, even in text mode. No live speech accuracy or acoustic latency is claimed. A production trial would measure time to first audible sample, interruption latency and transcription error across browsers and accents.
 
-## Provenance
+## Project notes
 
-Independent, AI-assisted portfolio prototype inspired by the **Realtime Voice AI Agent with RAG** topic in Krish Naik Academy. All examples are synthetic. The implementation contains no downloaded course code, customer records or employer assets.
+An independent, AI-assisted prototype by [Umair Moinuddin](https://github.com/umairmoinuddin) using synthetic data. [Implementation background](ORIGIN.md)
