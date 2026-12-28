@@ -2,6 +2,8 @@
 
 A user asks about a lost badge, then switches to a laptop return. If the badge lookup finishes late, the assistant can speak the wrong answer. I give each turn an ID and check it before accepting a transcript, a search result or a playback callback.
 
+![Illustrative turn timeline showing a superseded badge reply dropped before playback](preview.png)
+
 Try the [interactive demo](index.html) locally or inspect the [interruption tests](turns.test.js). The demo uses a deliberate delay so you can reproduce the race without a microphone.
 
 ## Quick start
