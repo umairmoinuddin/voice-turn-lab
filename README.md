@@ -35,4 +35,4 @@ Tests reject 100 interrupted retrievals, exercise duplicate transcripts and use 
 
 ## Project notes
 
-An independent, AI-assisted prototype by [Umair Moinuddin](https://github.com/umairmoinuddin) using synthetic data. [Implementation background](ORIGIN.md)
+An independent prototype by [Umair Moinuddin](https://github.com/umairmoinuddin) using synthetic data. [Implementation background](ORIGIN.md)
