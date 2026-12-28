@@ -14,6 +14,14 @@ A user asks about a lost badge, then switches to a laptop return. If the badge l
 
 Try the [interactive demo](index.html) locally or inspect the [interruption tests](turns.test.js). The demo uses a deliberate delay so you can reproduce the race without a microphone.
 
+## My engineering decisions
+
+- **Design** — I designed the assistant so only the current conversation turn can start playback.
+- **Implementation** — I implemented [turn IDs and cancellation checks](turns.js) and [tested delayed replies](turns.test.js) in a simulated conversation.
+- **AI assistance** — I used AI to help develop the browser prototype and document its interruption sequence.
+- **What failed** — In the simulated race, the badge lookup finished after the user switched to a laptop return. The turn check discarded the stale answer.
+- **Before production** — I’d cancel the underlying request as well and measure how long buffered audio continues at the listener’s device.
+
 ## Quick start
 
 Run the automated checks with Node.js 22 or newer.
